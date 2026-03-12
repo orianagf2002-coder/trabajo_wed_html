@@ -1,0 +1,276 @@
+* {
+    box-sizing: border-box;
+
+}
+
+/*Estilos del cuerpo*/
+body {
+    font-family: " Times new Roman, serif,Helvetica, , sans-serif";
+    margin: 0;
+}
+
+/*logo y encabezado */
+header {
+    background-color: rgb(194, 144, 88);
+    padding: 60px;
+    text-align: center;
+    color: white;
+}
+
+/*barra de navegacion*/
+nav {
+    display: flex;
+    background-color: rgb(0, 0, 0);
+}
+
+/*Cambiar de color al pasar el mouse por encima de los enlaces de navegación*/
+nav a:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+/*Estilos de navegacion bar links*/
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/*Cambiar de color al pasar el mouse por encima de los enlaces de navegación*/
+nav a:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+
+/* Columna de contenido */
+.container {
+    display: flex;
+    flex-wrap: nowrap;
+    min-height: 500px;
+}
+
+/*Estilos de la columna isquierda */
+aside {
+    flex: 0 0 30%;
+    background-color: rgb(204, 188, 158);
+    padding: 20px;
+    min-width: 250px;
+    overflow-y: auto;
+}
+
+/*Estilos de la columna principal*/
+section {
+    flex: 0 0 70%;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    min-width: 500px;
+    overflow-y: auto;
+}
+
+/*Estilos para las imágenes*/
+
+.img60 {
+    width: 100px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.img200 {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/*Contenedor boton de busqueda*/
+.busqueda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 30px 0;
+    margin: 20px 0;
+}
+
+/*input (caja de texto)*/
+.busqueda input {
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #c2908c;
+    border-radius: 8px;
+    width: 300px;
+
+}
+
+/* El botón */
+.busqueda button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color: #c2908c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.busqueda button:hover {
+    background-color: #a67968;
+    transform: scale(1.05)
+}
+
+/*Estilos de navegacion bar links*/
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+
+
+
+/*pie de pagina*/
+footer {
+    background-color: rgb(194, 144, 88);
+    padding: 20px;
+    text-align: center;
+    color: rgb(10, 10, 10);
+}
+
+/* Decoración de redes sociales */
+.social-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* Espacio entre iconos */
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.social-media a {
+    display: inline-block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    /* Animación suave */
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Sombra */
+}
+
+/* Estilos para formularios */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: auto;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+input[type="submit"] {
+    background-color: #52af55;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a09b;
+}
+
+.social-media a:hover {
+    transform: scale(1.1);
+    /* Agranda al pasar mouse */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    /* Sombra más intensa */
+    background-color: rgba(255, 255, 255, 1);
+}
+
+main {
+    max-width: 800px;
+    padding: 1rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 200PX 200PX 200PX 200PX;
+    grid-template-rows: 200px 200px 200px;
+    grid-gap: 1rem;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.item-a {
+    grid-row: 1 / 3;
+}
+
+.item-b {
+    grid-column: 3 / 5;
+}
+
+.item-c {
+    grid-row: 2 / 4;
+}
+
+.item-d {
+    grid-column: 3 / 5;
+}
+
+/*estilos de contacto*/
+.contacto {
+
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Times New Roman', serif;
+}
+
+.contacto h2 {
+    color: #c29058;
+}
+
+.datos,
+.mapa {
+    margin-bottom: 20px;
+}
+
+.mapa img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
